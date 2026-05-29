@@ -1,0 +1,5 @@
+vendor/
+.env
+nginx.conf
+coverage/
+.phpunit.result.cache

@@ -1,0 +1,36 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    ['id' =>  1, 'name' => 'Notebook Lenovo ThinkPad',    'category' => 'Electronics',  'price' => 32990],
+    ['id' =>  2, 'name' => 'Mechanická klávesnice',       'category' => 'Accessories',  'price' =>  2490],
+    ['id' =>  3, 'name' => 'Monitor Dell 27"',            'category' => 'Electronics',  'price' => 12490],
+    ['id' =>  4, 'name' => 'Ergonomická myš Logitech',    'category' => 'Accessories',  'price' =>  1290],
+    ['id' =>  5, 'name' => 'Stůl nastavitelný výškově',   'category' => 'Furniture',    'price' => 18500],
+    ['id' =>  6, 'name' => 'Kancelářská židle Herman',    'category' => 'Furniture',    'price' => 24900],
+    ['id' =>  7, 'name' => 'Webkamera Logitech C920',     'category' => 'Electronics',  'price' =>  2990],
+    ['id' =>  8, 'name' => 'Sluchátka Sony WH-1000XM5',   'category' => 'Electronics',  'price' =>  9490],
+    ['id' =>  9, 'name' => 'USB-C Hub 7v1',               'category' => 'Accessories',  'price' =>   890],
+    ['id' => 10, 'name' => 'SSD Samsung 1TB',             'category' => 'Storage',      'price' =>  2190],
+    ['id' => 11, 'name' => 'Raspberry Pi 5',              'category' => 'Electronics',  'price' =>  2490],
+    ['id' => 12, 'name' => 'NAS Synology DS223',          'category' => 'Storage',      'price' =>  9990],
+    ['id' => 13, 'name' => 'Tiskárna Brother HL-L2350DW', 'category' => 'Office',       'price' =>  4590],
+    ['id' => 14, 'name' => 'Projektor Epson EB-E01',      'category' => 'Electronics',  'price' => 14990],
+    ['id' => 15, 'name' => 'Reproduktor JBL Charge 5',    'category' => 'Electronics',  'price' =>  4290],
+    ['id' => 16, 'name' => 'Záložní baterie 20000mAh',    'category' => 'Accessories',  'price' =>   990],
+    ['id' => 17, 'name' => 'Stojan na monitor',           'category' => 'Furniture',    'price' =>  1490],
+    ['id' => 18, 'name' => 'Ethernet switch 8port',       'category' => 'Networking',   'price' =>   790],
+    ['id' => 19, 'name' => 'WiFi router ASUS AX55',       'category' => 'Networking',   'price' =>  3490],
+    ['id' => 20, 'name' => 'Kamera IP Reolink 8MP',       'category' => 'Security',     'price' =>  2990],
+    ['id' => 21, 'name' => 'Smart TV Samsung 55"',        'category' => 'Electronics',  'price' => 22990],
+    ['id' => 22, 'name' => 'Tablet iPad Air',             'category' => 'Electronics',  'price' => 19990],
+    ['id' => 23, 'name' => 'Stabilizátor napětí',         'category' => 'Electronics',  'price' =>  1890],
+    ['id' => 24, 'name' => 'Kabelový organizér',          'category' => 'Accessories',  'price' =>   390],
+    ['id' => 25, 'name' => 'Skartovačka dokumentů',       'category' => 'Office',       'price' =>  2190],
+    ['id' => 26, 'name' => 'Čtečka karet USB',            'category' => 'Accessories',  'price' =>   290],
+    ['id' => 27, 'name' => 'Klimatizace Daikin 3,5kW',    'category' => 'Appliances',   'price' => 29900],
+    ['id' => 28, 'name' => 'Server rack 12U',             'category' => 'Networking',   'price' => 12900],
+    ['id' => 29, 'name' => 'Elektrická tabule 65"',       'category' => 'Office',       'price' => 34900],
+    ['id' => 30, 'name' => 'Smart lock Yale Linus',       'category' => 'Security',     'price' =>  6490],
+];

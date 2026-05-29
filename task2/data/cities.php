@@ -1,0 +1,36 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    ['id' =>  1, 'name' => 'Praha',          'country' => 'Česká republika', 'population' => 1357326],
+    ['id' =>  2, 'name' => 'Berlín',         'country' => 'Německo',         'population' => 3645000],
+    ['id' =>  3, 'name' => 'Vídeň',          'country' => 'Rakousko',        'population' =>  1935000],
+    ['id' =>  4, 'name' => 'Bratislava',     'country' => 'Slovensko',       'population' =>  475503],
+    ['id' =>  5, 'name' => 'Varšava',        'country' => 'Polsko',          'population' => 1863056],
+    ['id' =>  6, 'name' => 'Budapešť',       'country' => 'Maďarsko',        'population' => 1752286],
+    ['id' =>  7, 'name' => 'Paříž',          'country' => 'Francie',         'population' => 2102650],
+    ['id' =>  8, 'name' => 'Londýn',         'country' => 'Velká Británie',  'population' => 8982000],
+    ['id' =>  9, 'name' => 'Madrid',         'country' => 'Španělsko',       'population' => 3305408],
+    ['id' => 10, 'name' => 'Řím',            'country' => 'Itálie',          'population' => 2873494],
+    ['id' => 11, 'name' => 'Amsterdam',      'country' => 'Nizozemsko',      'population' =>  921402],
+    ['id' => 12, 'name' => 'Brusel',         'country' => 'Belgie',          'population' =>  185103],
+    ['id' => 13, 'name' => 'Stockholm',      'country' => 'Švédsko',         'population' =>  975904],
+    ['id' => 14, 'name' => 'Helsinky',       'country' => 'Finsko',          'population' =>  656920],
+    ['id' => 15, 'name' => 'Oslo',           'country' => 'Norsko',          'population' =>  693491],
+    ['id' => 16, 'name' => 'Kodaň',          'country' => 'Dánsko',          'population' =>  794128],
+    ['id' => 17, 'name' => 'Lisabon',        'country' => 'Portugalsko',     'population' =>  545245],
+    ['id' => 18, 'name' => 'Atény',          'country' => 'Řecko',           'population' =>  664046],
+    ['id' => 19, 'name' => 'Záhřeb',         'country' => 'Chorvatsko',      'population' =>  767131],
+    ['id' => 20, 'name' => 'Lublaň',         'country' => 'Slovinsko',       'population' =>  284355],
+    ['id' => 21, 'name' => 'Tallinn',        'country' => 'Estonsko',        'population' =>  437619],
+    ['id' => 22, 'name' => 'Riga',           'country' => 'Lotyšsko',        'population' =>  614618],
+    ['id' => 23, 'name' => 'Vilnius',        'country' => 'Litva',           'population' =>  581941],
+    ['id' => 24, 'name' => 'Bucharest',      'country' => 'Rumunsko',        'population' => 1803425],
+    ['id' => 25, 'name' => 'Sofia',          'country' => 'Bulharsko',       'population' => 1307439],
+    ['id' => 26, 'name' => 'Bělehrad',       'country' => 'Srbsko',          'population' => 1688667],
+    ['id' => 27, 'name' => 'Sarajevo',       'country' => 'Bosna a Herceg.', 'population' =>  433145],
+    ['id' => 28, 'name' => 'Podgorica',      'country' => 'Černá Hora',      'population' =>  177683],
+    ['id' => 29, 'name' => 'Tirana',         'country' => 'Albánie',         'population' =>  800997],
+    ['id' => 30, 'name' => 'Skopje',         'country' => 'Severní Makedonie', 'population' => 544086],
+];

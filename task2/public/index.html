@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paginator</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Apply theme before first paint to avoid flash
+        (function () {
+            var saved = localStorage.getItem('theme');
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+<div class="container">
+    <nav id="dataset-tabs" class="dataset-tabs"></nav>
+
+    <div class="page-header">
+        <h1 id="dataset-label"></h1>
+        <button id="theme-toggle" class="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+            <span class="icon-sun">☀️ Light</span>
+            <span class="icon-moon">🌙 Dark</span>
+        </button>
+    </div>
+
+    <!-- empty dataset view -->
+    <section id="view-empty" class="empty-dataset" hidden>
+        <p class="empty">Empty data.</p>
+    </section>
+
+    <!-- data view -->
+    <section id="view-data" hidden>
+        <form id="search-form" class="search-form">
+            <input id="search-input" type="text" placeholder="">
+            <button type="submit">Search</button>
+            <a id="search-clear" class="btn-clear" href="#" hidden>✕ Clear</a>
+        </form>
+
+        <div class="toolbar">
+            <span id="results-info" class="results-info"></span>
+            <div id="per-page" class="per-page">Per page:</div>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead><tr id="table-head-row"></tr></thead>
+                <tbody id="table-body"></tbody>
+            </table>
+        </div>
+
+        <nav id="pagination" class="pagination" hidden>
+            <div id="pagination-prev" class="pagination-prev"></div>
+            <div id="pagination-pages" class="pagination-pages"></div>
+            <div id="pagination-next" class="pagination-next"></div>
+        </nav>
+    </section>
+</div>
+
+<!-- ── Templates ─────────────────────────────────────────────── -->
+
+<!-- one dataset tab -->
+<template id="tpl-tab">
+    <a class="dataset-tab"></a>
+</template>
+
+<!-- sortable column header -->
+<template id="tpl-th-sort">
+    <th><a class="sort-link"></a></th>
+</template>
+
+<!-- plain column header -->
+<template id="tpl-th-plain">
+    <th></th>
+</template>
+
+<!-- table row -->
+<template id="tpl-row">
+    <tr></tr>
+</template>
+
+<!-- pagination link -->
+<template id="tpl-page-link">
+    <a></a>
+</template>
+
+<!-- current page marker -->
+<template id="tpl-page-current">
+    <span class="current"></span>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

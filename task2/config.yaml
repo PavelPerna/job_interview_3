@@ -1,0 +1,50 @@
+server:
+  port: 9000
+
+client:
+  port: 8765
+
+pagination:
+  default_per_page: 10
+  per_page_options:
+    - 10
+    - 20
+    - 50
+
+datasets:
+  employees:
+    label: Employees
+    file: data/employees.php
+    search_columns: [name, city, role]
+    columns:
+      id:   { label: ID,   sort_enabled: false }
+      name: { label: Name, sort_enabled: true }
+      city: { label: City, sort_enabled: true }
+      role: { label: Role, sort_enabled: true }
+      age:  { label: Age,  sort_enabled: true, sort_order: desc }
+  products:
+    label: Products
+    file: data/products.php
+    search_columns: [name, category]
+    columns:
+      id:       { label: ID,       sort_enabled: false }
+      name:     { label: Name,     sort_enabled: true }
+      category: { label: Category, sort_enabled: true }
+      price:    { label: "Price (CZK)", sort_enabled: true, sort_order: desc }
+  cities:
+    label: Cities
+    pagination:
+      default_per_page: 5
+      per_page_options: [5, 10, 20]
+    file: data/cities.php
+    search_columns: [name, country]
+    columns:
+      id:         { label: ID,         sort_enabled: false }
+      name:       { label: City,       sort_enabled: true }
+      country:    { label: Country,    sort_enabled: true }
+      population: { label: Population, sort_enabled: true, sort_order: desc }
+  orders:
+    label: Orders (100% generic)
+    file: data/orders.php
+  empty:
+    label: Empty Dataset
